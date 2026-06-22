@@ -1,0 +1,18 @@
+{
+  "name": "anvl-session-verify",
+  "version": "1.0.0",
+  "description": "Verify ANVL SIWS session cookies in any Node.js server framework — Express, Fastify, Hono, Elysia, vanilla HTTP.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "keywords": ["anvl", "session", "middleware", "express", "fastify", "hono", "solana", "siws", "auth"],
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "dev":   "tsc --watch"
+  },
+  "devDependencies": {
+    "@types/node":    "^20.11.30",
+    "typescript":     "^5.4.2"
+  }
+}
